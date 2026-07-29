@@ -4,11 +4,11 @@
 
 <br/><br/>
 
-**[✦ &nbsp;e n t e r&nbsp; t h e&nbsp; s i t e&nbsp; ✦](https://sarathsai4.github.io/jobpilot-site/)**
+**[✦ &nbsp;e n t e r&nbsp; t h e&nbsp; s i t e&nbsp; ✦](https://sujithsrinivasg8-dev.github.io/jobpilot-site/)**
 
 <br/>
 
-[![deploy](https://github.com/Sarathsai4/jobpilot-site/actions/workflows/deploy.yml/badge.svg)](https://github.com/Sarathsai4/jobpilot-site/actions/workflows/deploy.yml)
+[![deploy](https://github.com/sujithsrinivasg8-dev/jobpilot-site/actions/workflows/deploy.yml/badge.svg)](https://github.com/sujithsrinivasg8-dev/jobpilot-site/actions/workflows/deploy.yml)
 ![vite](https://img.shields.io/badge/vite-6-0A0801?labelColor=D9D7D4&color=0A0801)
 ![gsap](https://img.shields.io/badge/gsap-3.13-0A0801?labelColor=D9D7D4&color=0A0801)
 ![lenis](https://img.shields.io/badge/lenis-smooth-0A0801?labelColor=D9D7D4&color=0A0801)
@@ -171,7 +171,7 @@ npm run build      # → dist/  (fully static, deploy anywhere)
 npm run preview    # inspect the production build locally
 ```
 
-Pushing to `main` auto-builds and deploys to **[GitHub Pages](https://sarathsai4.github.io/jobpilot-site/)** via Actions.
+Pushing to `main` auto-builds and deploys to **[GitHub Pages](https://sujithsrinivasg8-dev.github.io/jobpilot-site/)** via Actions.
 
 ## ✦ the pages
 
